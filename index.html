@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ca" data-theme="light">
+<html lang="ca" data-theme="dark">
 
 <head>
     <meta charset="utf-8">
@@ -12,6 +12,9 @@
 </head>
 
 <body class="dark">
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <div class="ambient-bg" aria-hidden="true"></div>
+    <div class="ambient-grid" aria-hidden="true"></div>
     <header class="site-header">
         <div class="wrap">
             <h1 class="site-title">Carles Mellado Bosch <span class="subtitle">— Institut Montilivi</span></h1>
@@ -54,6 +57,13 @@
                 <h2 id="about-title">Professor, tutor, desenvolupador i consultor d'Informàtica</h2>
                 <p id="about-text">Sóc professor d'informàtica amb experiència en consultoria informàtica i desenvolupament web.</p>
             </div>
+            <div class="rag-universe" id="ragUniverse" aria-label="Univers tecnològic i docent">
+                <div class="universe-glow" aria-hidden="true"></div>
+                <div class="universe-core">
+                    <img src="assets/img/perfil-carles.png" alt="Carles Mellado Bosch">
+                </div>
+                <div class="universe-orbit" id="universeOrbit"></div>
+            </div>
         </section>
 
         <section id="carrera" class="carrera" aria-labelledby="carrera-title">
@@ -66,22 +76,22 @@
 
             <div class="timeline-wrapper" aria-hidden="false">
                 <ol class="timeline">
-                    <li class="event"><time datetime="1994">1990</time>
+                    <li class="event" data-milestone="1a pàgina web (CERN)"><time datetime="1990">1990</time>
                         <div class="event-title">POO Pascal</div>
                     </li>
-                    <li class="event"><time datetime="1994">1991</time>
+                    <li class="event" data-milestone="Naixement Linux i WWW"><time datetime="1991">1991</time>
                         <div class="event-title">Programació CAD/CAM</div>
                     </li>
-                    <li class="event"><time datetime="1994">1992</time>
+                    <li class="event"><time datetime="1992">1992</time>
                         <div class="event-title">POO Pascal</div>
                     </li>
-                    <li class="event"><time datetime="1994">1993</time>
+                    <li class="event" data-milestone="Navegador Mosaic"><time datetime="1993">1993</time>
                         <div class="event-title">Programació CAD/CAM</div>
                     </li>
                     <li class="event"><time datetime="1994">1994</time>
                         <div class="event-title">Programació Visual Basic</div>
                     </li>
-                    <li class="event"><time datetime="1995">1995</time>
+                    <li class="event" data-milestone="Inici d'Internet i Win 95"><time datetime="1995">1995</time>
                         <div class="event-title">COBOL</div>
                     </li>
                     <li class="event"><time datetime="1996">1996</time>
@@ -90,17 +100,17 @@
                     <li class="event"><time datetime="1997">1997</time>
                         <div class="event-title">Anàlisis de Sistemes</div>
                     </li>
-                    <li class="event"><time datetime="1998">1998</time>
+                    <li class="event" data-milestone="Neix Google"><time datetime="1998">1998</time>
                         <div class="event-title">Programació avançada</div>
                     </li>
-                    <li class="event"><time datetime="1999">1999</time>
+                    <li class="event" data-milestone="Era P2P (Napster)"><time datetime="1999">1999</time>
                         <div class="event-title">Projectes</div>
                     </li>
-                    <li class="event"><time datetime="2000">2000</time>
+                    <li class="event" data-milestone="Efecte 2000 (Y2K)"><time datetime="2000">2000</time>
                         <div class="event-title">Web</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
-                    <li class="event"><time datetime="2001">2001</time>
+                    <li class="event" data-milestone="Windows XP i Wikipedia"><time datetime="2001">2001</time>
                         <div class="event-title">Xarxes</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
@@ -112,11 +122,11 @@
                         <div class="event-title">Bases de dades</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
-                    <li class="event"><time datetime="2004">2004</time>
+                    <li class="event" data-milestone="Neix Ubuntu i Web 2.0"><time datetime="2004">2004</time>
                         <div class="event-title">Xarxes</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
-                    <li class="event"><time datetime="2005">2005</time>
+                    <li class="event" data-milestone="Creació de Git"><time datetime="2005">2005</time>
                         <div class="event-title">Sistemes informàtics</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
@@ -124,11 +134,11 @@
                         <div class="event-title">Programació</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
-                    <li class="event"><time datetime="2007">2007</time>
+                    <li class="event" data-milestone="Era Smartphone"><time datetime="2007">2007</time>
                         <div class="event-title">Xarxes CISCO CCNA</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
-                    <li class="event"><time datetime="2008">2008</time>
+                    <li class="event" data-milestone="Bitcoin i Blockchain"><time datetime="2008">2008</time>
                         <div class="event-title">Sistemes informàtics</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
@@ -136,7 +146,7 @@
                         <div class="event-title">Programació ASP</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
-                    <li class="event"><time datetime="2010">2010</time>
+                    <li class="event" data-milestone="Cultura Hacker i Hacktivisme"><time datetime="2010">2010</time>
                         <div class="event-title">Xarxes</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
@@ -148,7 +158,7 @@
                         <div class="event-title">XML</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
-                    <li class="event"><time datetime="2013">2013</time>
+                    <li class="event" data-milestone="Arribada de Docker"><time datetime="2013">2013</time>
                         <div class="event-title">Bases de dades</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
@@ -156,7 +166,7 @@
                         <div class="event-title">Web</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
-                    <li class="event"><time datetime="2015">2015</time>
+                    <li class="event" data-milestone="Ethereum i Smart Contracts"><time datetime="2015">2015</time>
                         <div class="event-title">Xarxes</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
@@ -164,7 +174,7 @@
                         <div class="event-title">Web</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
-                    <li class="event"><time datetime="2017">2017</time>
+                    <li class="event" data-milestone="WannaCry i Ciberseguretat"><time datetime="2017">2017</time>
                         <div class="event-title">PHP</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
@@ -176,7 +186,7 @@
                         <div class="event-title">Programació</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
-                    <li class="event"><time datetime="2020">2020</time>
+                    <li class="event" data-milestone="Teletreball i Cloud"><time datetime="2020">2020</time>
                         <div class="event-title">Backend</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
@@ -184,7 +194,7 @@
                         <div class="event-title">Projecte</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
-                    <li class="event"><time datetime="2022">2022</time>
+                    <li class="event" data-milestone="Boom de la IA (LLMs)"><time datetime="2022">2022</time>
                         <div class="event-title">Pràctiques</div>
                         <div class="event-subtitle">Coordinació TIC</div>
                     </li>
@@ -194,13 +204,17 @@
                     <li class="event"><time datetime="2024">2024</time>
                         <div class="event-title">Projecte Web</div>
                     </li>
-                    <li class="event"><time datetime="2025">2025</time>
+                    <li class="event" data-milestone="Agents d'IA i automatització"><time datetime="2025">2025</time>
                         <div class="event-title">MVC Symfony</div>
                     </li>
-                    <li class="event"><time datetime="2026">2026</time>
+                    <li class="event loop-end"><time datetime="2026">2026</time>
                         <div class="event-title">InnovaFP</div>
                     </li>
                 </ol>
+            </div>
+            <div class="timeline-controls" aria-label="Controls del cronograma">
+                <button type="button" class="timeline-btn" id="timelinePrev" aria-label="Anar enrere">&#10094;</button>
+                <button type="button" class="timeline-btn" id="timelineNext" aria-label="Anar endavant">&#10095;</button>
             </div>
         </section>
 
@@ -210,16 +224,22 @@
             <p class="section-desc">Un repàs interactiu de l'evolució dels llenguatges de desenvolupament, des dels inicis fins a la Intel·ligència Artificial.</p>
             <div class="terminal-container">
                 <div class="terminal-header">
-                    <div class="terminal-buttons">
+                    <div class="terminal-buttons" aria-hidden="true">
                         <span class="close"></span>
                         <span class="minimize"></span>
                         <span class="maximize"></span>
                     </div>
-                    <div class="terminal-title">evolució_tecnològica.exe</div>
+                    <div class="terminal-title" id="ideFilename">hello_world.pas</div>
+                    <button type="button" class="ide-play-btn" id="idePlayToggle" aria-label="Pausar o reprendre animació">⏸ Pausa</button>
                 </div>
+                <div class="ide-tabs" id="ideTabs" role="tablist" aria-label="Llenguatges de programació"></div>
                 <div class="terminal-body" id="terminal-output">
-                    <!-- S'omplirà amb JS -->
+                    <div class="ide-gutter" id="ideGutter" aria-hidden="true">1</div>
+                    <div class="ide-code-wrap"><span class="typed-code" id="ideTypedCode"></span><span class="cursor">_</span></div>
                 </div>
+                <div class="ide-status">
+                    <span id="ideEra">1990 · Programació estructurada</span>
+                    <span class="ide-status-lang" id="ideStatusLang">PASCAL</span>
                 </div>
             </div>
         </section>
@@ -241,157 +261,164 @@
                     <div class="notebook-pages">
                         <!-- Pàgina 1 -->
                         <article class="notebook-page active" id="page-tradicional">
-                            <span class="page-date">Inicis i Consolidació</span>
-                            <h3>Metodologia Clàssica Magistral</h3>
-                            <p>L'ensenyament informàtic se sustentava principalment en lliçons unidireccionals on el professor transferia coneixement tècnic. Els fonaments com PASCAL i C s'aprenien primer abstractament, per després codificar-los.</p>
-                            <ul class="notebook-list">
-                                <li>Pissarra com a eina central de disseny d'algorismes i estructures de dades.</li>
-                                <li>Exàmens i proves teòrico-pràctiques individuals tancades per l'avaluació.</li>
-                                <li>L'estudiant assumia un rol d'assimilador passiu d'instruccions i sintaxi.</li>
-                            </ul>
+                            <div class="method-grid">
+                                <div class="method-text">
+                                    <span class="page-date">Inicis i Consolidació</span>
+                                    <h3>Metodologia Clàssica Magistral</h3>
+                                    <p>L'ensenyament informàtic se sustentava principalment en lliçons unidireccionals on el professor transferia coneixement tècnic. Els fonaments com PASCAL i C s'aprenien primer abstractament, per després codificar-los.</p>
+                                    <ul class="notebook-list">
+                                        <li>Pissarra com a eina central de disseny d'algorismes i estructures de dades.</li>
+                                        <li>Exàmens i proves teòrico-pràctiques individuals tancades per l'avaluació.</li>
+                                        <li>L'estudiant assumia un rol d'assimilador passiu d'instruccions i sintaxi.</li>
+                                    </ul>
+                                </div>
+                                <div class="method-visual">
+                                    <img src="assets/img/im1.jpeg" alt="Metodologia Clàssica Magistral">
+                                </div>
+                            </div>
                         </article>
                         
                         <!-- Pàgina 2 -->
                         <article class="notebook-page" id="page-tic">
-                            <span class="page-date">Transició Tecnològica</span>
-                            <h3>Ús d'Eines Digitals (TIC)</h3>
-                            <p>Amb l'arribada dels entorns interactius, els projectors o les plataformes educatives com Moodle, apareixen maneres més potents per visualitzar codi i diagrames; fomentant la creació de materials multimèdia.</p>
-                            <ul class="notebook-list">
-                                <li>Presentacions riques, apunts interactius i exemples de codi visual (HTML/CSS/Visual Basic).</li>
-                                <li>Intranets i plataformes on lliurar i estructurar els exercicis.</li>
-                                <li>Inici a la participació telemàtica, tot i mantenir-se un ritme dirigit pel professorat.</li>
-                            </ul>
+                            <div class="method-grid">
+                                <div class="method-text">
+                                    <span class="page-date">Transició Tecnològica</span>
+                                    <h3>Ús d'Eines Digitals (TIC)</h3>
+                                    <p>Amb l'arribada dels entorns interactius, els projectors o les plataformes educatives com Moodle, apareixen maneres més potents per visualitzar codi i diagrames; fomentant la creació de materials multimèdia.</p>
+                                    <ul class="notebook-list">
+                                        <li>Presentacions riques, apunts interactius i exemples de codi visual (HTML/CSS/Visual Basic).</li>
+                                        <li>Intranets i plataformes on lliurar i estructurar els exercicis.</li>
+                                        <li>Inici a la participació telemàtica, tot i mantenir-se un ritme dirigit pel professorat.</li>
+                                    </ul>
+                                </div>
+                                <div class="method-visual">
+                                    <img src="assets/img/img2.jpeg" alt="Ús d'Eines Digitals (TIC)" loading="lazy">
+                                </div>
+                            </div>
                         </article>
 
                         <!-- Pàgina 3 -->
                         <article class="notebook-page" id="page-flipped">
-                            <span class="page-date">Innovació Moderna</span>
-                            <h3>Classe Invertida (Flipped Classroom)</h3>
-                            <p>Hi ha un trencament del paradigma d'una assignatura purament teòrica al centre de l'aula. Els conceptes i vídeotutorials (ex: funcionament del DOM, protocols HTTPS) s'estudien o assagen a casa prèviament o autònomament.</p>
-                            <ul class="notebook-list">
-                                <li>El professor actua de <strong>filtre i guia</strong> dins la formació individualitzada.</li>
-                                <li>Introducció de <em>Gamificació</em>, insígnies i reptes curts per resoldre problemes abstractes (p. ex., aprenentatge de JavaScript avançat).</li>
-                                <li>El temps de classe serveix per la resolució pràctica d'errors ('debatre i depurar el codi').</li>
-                            </ul>
+                            <div class="method-grid">
+                                <div class="method-text">
+                                    <span class="page-date">Innovació Moderna</span>
+                                    <h3>Classe Invertida (Flipped Classroom)</h3>
+                                    <p>Hi ha un trencament del paradigma d'una assignatura purament teòrica al centre de l'aula. Els conceptes i vídeotutorials (ex: funcionament del DOM, protocols HTTPS) s'estudien o assagen a casa prèviament o autònomament.</p>
+                                    <ul class="notebook-list">
+                                        <li>El professor actua de <strong>filtre i guia</strong> dins la formació individualitzada.</li>
+                                        <li>Introducció de <em>Gamificació</em>, insígnies i reptes curts per resoldre problemes abstractes (p. ex., aprenentatge de JavaScript avançat).</li>
+                                        <li>El temps de classe serveix per la resolució pràctica d'errors ('debatre i depurar el codi').</li>
+                                    </ul>
+                                </div>
+                                <div class="method-visual">
+                                    <img src="assets/img/img3.jpeg" alt="Classe Invertida (Flipped Classroom)" loading="lazy">
+                                </div>
+                            </div>
                         </article>
 
                         <!-- Pàgina 4 -->
                         <article class="notebook-page" id="page-abp">
-                            <span class="page-date">Focus Actual</span>
-                            <h3>El motor: Metodologies Àgils i de l'ABP</h3>
-                            <p>L'últim i el millor pas fins ara ha estat l'<strong>Aprenentatge Basat en Projectes (ABP o PBL)</strong>. Els estudiants simulen, per petits grups i equips creatius, agències de desenvolupament reals aplicant pràctiques àgils de <em>Software Engineering</em> per desenvolupar projectes complexos que superen els límits de programar en solitari.</p>
-                            <ul class="notebook-list">
-                                <li>Treball cooperatiu, empàtic i basat en desafiaments de clients reals amb tecnologies líders com Symfony, React o IA.</li>
-                                <li>Dinàmiques iteratives tipus 'Sprints' (<em>Scrum/Agile</em>).</li>
-                                <li>El docent actua de figura experta ('Product Owner' i 'Scrum Master'), assessorant, avaluant des d'una perspectiva global i facilitant camins.</li>
-                                <li>Generació d'un valor enorme d'aprenentatge gràcies a l'error col·lectiu, l'auto-avaluació grupal i la creativitat.</li>
-                            </ul>
-                        </article>
-                    </div>
-                </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Secció: Tutoria i Empresa (FP Dual i FCT) -->
-        <section id="tutoria" class="tutoria" aria-labelledby="tutoria-title">
-            <div class="tutoria-header">
-                <h2 id="tutoria-title" class="section-title">Tutoria i Món Empresarial</h2>
-                <p class="section-desc">L'evolució de l'acompanyament a l'alumne: des de la tutoria de grup fins a la integració total amb l'empresa tecnològica mitjançant l'FP Dual.</p>
-            </div>
-
-            <div class="bento-grid">
-                <!-- Card 1: Tutoria de grup -->
-                <article class="bento-card card-tutor">
-                    <div class="bento-icon">
-                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
-                    </div>
-                    <h3>Tutoria de Grup i Acompanyament</h3>
-                    <p>Més enllà del codi, hi ha el creixement personal. Formació transversal on el saber ser és tan important com el saber fer: seguiment personal, orientació acadèmica i professional constant.</p>
-                </article>
-
-                <!-- Card 2: FCT clàssiques -->
-                <article class="bento-card card-fct">
-                    <div class="bento-icon">
-                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
-                    </div>
-                    <h3>Evolució de les Pràctiques (FCT)</h3>
-                    <p>Històricament, l'alumne realitzava un pas pràctic clau al final del cicle: les FCT (Formació en Centres de Treball), on aplicava els coneixements adquirits presencialment a l'aula dins el teixit professional.</p>
-                </article>
-
-                <!-- Card 3: FP DUAL -->
-                <article class="bento-card card-dual">
-                    <div class="dual-badge">Integració DUAL</div>
-                    <div class="bento-icon">
-                        <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
-                    </div>
-                    <h3>L'Excel·lència de l'FP Dual en DAW</h3>
-                    <p>Com a tutor de pràctiques a empreses, hem liderat la implantació de l'<strong>FP Dual</strong> al CFGS de Desenvolupament d'Aplicacions Web. Això implica una reorganització formativa profunda per encabir la dinàmica de la pràctica diària en horaris de cicle formatiu.</p>
-                    <ul class="corporate-list">
-                        <li><strong>Doble vincle:</strong> L'alumne fa d'aprenent/treballador a l'empresa IT (Frontend/Backend).</li>
-                        <li><strong>Mentoria real:</strong> Connexió constant per alinear els reptes de la feina amb el currículum del centre.</li>
-                        <li><strong>Reorganització:</strong> Adaptació contínua de materials i hores lectives centrada a necessitats reals del mercat.</li>
-                    </ul>
-                </article>
-            </div>
-        </section>
-
-        <!-- Secció: Internacionalització i Erasmus+ -->
-        <section id="erasmus" class="erasmus" aria-labelledby="erasmus-title">
-            <div class="erasmus-container">
-                <div class="erasmus-glow"></div>
-                <div class="erasmus-content">
-                    <h2 id="erasmus-title" class="section-title text-light">Internacionalització i Erasmus+</h2>
-                    <p class="section-desc text-light">Creuant fronteres per enriquir el currículum. La visió europea és essencial per aportar talent global al nostre sector IT local.</p>
-                    
-                    <div class="erasmus-grid">
-                        <!-- Card: Projectes Europeus -->
-                        <article class="erasmus-card">
-                            <div class="card-glass">
-                                <div class="icon-europe">
-                                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                            <div class="method-grid">
+                                <div class="method-text">
+                                    <span class="page-date">Focus Actual</span>
+                                    <h3>El motor: Metodologies Àgils i de l'ABP</h3>
+                                    <p>L'últim i el millor pas fins ara ha estat l'<strong>Aprenentatge Basat en Projectes (ABP o PBL)</strong>. Els estudiants simulen, per petits grups i equips creatius, agències de desenvolupament reals aplicant pràctiques àgils de <em>Software Engineering</em> per desenvolupar projectes complexos que superen els límits de programar en solitari.</p>
+                                    <ul class="notebook-list">
+                                        <li>Treball cooperatiu, empàtic i basat en desafiaments de clients reals amb tecnologies líders com Symfony, React o IA.</li>
+                                        <li>Dinàmiques iteratives tipus 'Sprints' (<em>Scrum/Agile</em>).</li>
+                                        <li>El docent actua de figura experta ('Product Owner' i 'Scrum Master'), assessorant, avaluant des d'una perspectiva global i facilitant camins.</li>
+                                        <li>Generació d'un valor enorme d'aprenentatge gràcies a l'error col·lectiu, l'auto-avaluació grupal i la creativitat.</li>
+                                    </ul>
                                 </div>
-                                <h3 class="text-light">Projectes Curriculars Europeus</h3>
-                                <p class="text-light-muted">Participació activa en projectes col·laboratius transnacionals. Intercanviem metodologies educatives capdavanteres amb instituts i startups tecnològiques de l'àmbit de la UE per apropar-les al nostre cicle.</p>
-                            </div>
-                        </article>
-
-                        <!-- Card: FCT a l'estranger -->
-                        <article class="erasmus-card">
-                            <div class="card-glass">
-                                <div class="icon-flight">
-                                    <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 2L11 13"></path><path d="M22 2l-7 20-4-9-9-4 20-7z"></path></svg>
+                                <div class="method-visual">
+                                    <img src="assets/img/img4.jpeg" alt="Metodologies Àgils i Aprenentatge Basat en Projectes" loading="lazy">
                                 </div>
-                                <h3 class="text-light">Mobilitat i FCT Europea</h3>
-                                <p class="text-light-muted">Tutorització i seguiment exigent d'alumnes realitzant l'FCT becats per <strong>Erasmus+</strong> a empreses estrangeres. Garantim que visquin una experiència transversal impecable i assoleixin cotes altes d'autonomia professional IT.</p>
                             </div>
                         </article>
                     </div>
                 </div>
+            </div>
+        </section>
+
+        <!-- Secció: Galàxia Docent, Empresa i Internacionalització (2 nivells) -->
+        <section id="tutoria" class="galaxy-section" aria-labelledby="tutoria-title">
+            <span id="erasmus" aria-hidden="true"></span>
+            <h2 id="tutoria-title" class="section-title">Tutoria, Empresa i Internacionalització</h2>
+            <p class="section-desc">Un ecosistema en dos nivells: des de l'acompanyament proper i l'FP Dual fins a la projecció europea amb Erasmus+.</p>
+
+            <div class="galaxy-layout">
+                <div class="galaxy-stage" id="galaxyStage" aria-label="Sistema planetari interactiu de tutoria i internacionalització">
+                    <div class="orbit-ring outer" aria-hidden="true">
+                        <span class="orbit-ring-label">Nivell 2 · Europa &amp; Erasmus+</span>
+                    </div>
+                    <div class="orbit-ring inner" aria-hidden="true">
+                        <span class="orbit-ring-label">Nivell 1 · Tutoria &amp; Empresa</span>
+                    </div>
+                    <div class="galaxy-core">
+                        <span>Progrés de l'Alumne</span>
+                    </div>
+                    <div class="galaxy-orbit-layer" id="galaxyOrbitLayer"></div>
+                </div>
+
+                <article class="galaxy-panel" id="galaxyPanel" aria-live="polite">
+                    <div class="galaxy-panel-meta">
+                        <span class="galaxy-level-badge" id="galaxyLevelBadge">Nivell 1 · Tutoria &amp; Empresa</span>
+                        <span class="galaxy-hint">Clica o passa per un planeta</span>
+                    </div>
+                    <h3 id="galaxyTitle">L'Excel·lència de l'FP Dual en DAW</h3>
+                    <p id="galaxyDesc"></p>
+                    <ul class="galaxy-panel-list" id="galaxyList"></ul>
+                    <div class="galaxy-pills" id="galaxyPills" role="tablist" aria-label="Seleccionar planeta"></div>
+                </article>
             </div>
         </section>
 
         <section id="projects" class="projects" aria-labelledby="projects-title">
             <h2 id="projects-title" class="section-title">Projectes destacats</h2>
-            <div class="grid">
-                <article class="card">
-                    <div class="card-content">
+            <p class="section-desc">Iniciatives reals de desenvolupament i innovació educativa al centre.</p>
+            <div class="showcase-grid">
+                <article class="showcase-card">
+                    <div>
+                        <div class="card-top">
+                            <div class="card-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>
+                            </div>
+                            <span class="status-pill"><span class="pulse-dot" aria-hidden="true"></span>En producció</span>
+                        </div>
                         <h3>Intranet institut</h3>
-                        <p>Desenvolupament d'una intranet per a l'institut Montilivi, com a suport educatiu a la gestió
-                            integral del centre.</p>
-                        <p class="meta">Inici: Curs 2000-2001 (Versió 1, 2 i 3 actual).</p>
+                        <p>Desenvolupament d'una intranet per a l'institut Montilivi, com a suport educatiu a la gestió integral del centre.</p>
+                        <div class="card-tags">
+                            <span class="card-tag">Curs 2000–2001</span>
+                            <span class="card-tag">v1 · v2 · v3</span>
+                            <span class="card-tag">Gestió centre</span>
+                        </div>
                     </div>
-                    <a href="https://www.institutmontilivi.cat" class="button" target="_blank" rel="noopener">Visitar
-                        intranet</a>
+                    <div class="card-footer">
+                        <span class="card-meta-text">Institut Montilivi</span>
+                        <a href="https://www.institutmontilivi.cat" class="pill-link" target="_blank" rel="noopener">Visitar intranet &#8599;</a>
+                    </div>
                 </article>
-                <article class="card">
-                    <div class="card-content">
+
+                <article class="showcase-card">
+                    <div>
+                        <div class="card-top">
+                            <div class="card-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg>
+                            </div>
+                            <span class="status-pill"><span class="pulse-dot" aria-hidden="true"></span>Actiu · 2026</span>
+                        </div>
                         <h3>Projectes d'Innovació FP</h3>
                         <p>Participació en l'equip impulsor de projectes d'innovació en formació professional.</p>
-                        <p class="meta">Actualment: Implantació de IA local i millora UX.</p>
+                        <div class="card-tags">
+                            <span class="card-tag">IA Local</span>
+                            <span class="card-tag">Millora UX</span>
+                            <span class="card-tag">InnovaFP</span>
+                        </div>
                     </div>
-                    <a href="projectes/InnovaFP.html" class="button" target="_blank"
-                        rel="noopener">+ Info projecte</a>
+                    <div class="card-footer">
+                        <span class="card-meta-text">Innovació aplicada</span>
+                        <a href="projectes/InnovaFP.html" class="pill-link" target="_blank" rel="noopener">+ Info projecte &#8599;</a>
+                    </div>
                 </article>
             </div>
         </section>
@@ -399,46 +426,90 @@
         <section id="animacions" class="animacions" aria-labelledby="animacions-title">
             <h2 id="animacions-title" class="section-title">Animacions</h2>
             <p class="section-desc">Demostracions i animacions interactives per facilitar l'aprenentatge.</p>
-            <div class="grid">
-                <article class="card">
-                    <div class="card-content">
+            <div class="showcase-grid">
+                <article class="showcase-card">
+                    <div>
+                        <div class="card-top">
+                            <div class="card-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                            </div>
+                            <span class="status-pill">API &amp; JWT</span>
+                        </div>
                         <h3>Animació HTTP API JWT</h3>
                         <p>Animació demostrativa del protocol HTTP en una API REST.</p>
                     </div>
-                    <a href="animacions/http-api-jwt/v2/index.html" class="button" target="_blank" rel="noopener">Veure
-                        animació</a>
+                    <div class="card-footer">
+                        <span class="card-meta-text">Interactiva · v2</span>
+                        <a href="animacions/http-api-jwt/v2/index.html" class="pill-link" target="_blank" rel="noopener">Veure animació &#8599;</a>
+                    </div>
                 </article>
-                <article class="card">
-                    <div class="card-content">
+
+                <article class="showcase-card">
+                    <div>
+                        <div class="card-top">
+                            <div class="card-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><line x1="6" y1="9" x2="6" y2="21"/></svg>
+                            </div>
+                            <span class="status-pill">Git &amp; Docker</span>
+                        </div>
                         <h3>Animació GIT</h3>
                         <p>Animació demostrativa del protocol GIT / GitHub / Docker.</p>
                     </div>
-                    <a href="animacions/git/v3/index.html" class="button" target="_blank" rel="noopener">Veure
-                        animació</a>
-                </article>
-                <article class="card">
-                    <div class="card-content">
-                        <h3>Animació CPU</h3>
-                        <p>Animació demostrativa del funcionament de la CPU & LLM.</p>
+                    <div class="card-footer">
+                        <span class="card-meta-text">Interactiva · v3</span>
+                        <a href="animacions/git/v3/index.html" class="pill-link" target="_blank" rel="noopener">Veure animació &#8599;</a>
                     </div>
-                    <a href="animacions/CPU/index.html" class="button" target="_blank" rel="noopener">Veure
-                        animació</a>
                 </article>
-                <article class="card">
-                    <div class="card-content">
-                        <h3>Animació Transformers & Tokens</h3>
+
+                <article class="showcase-card">
+                    <div>
+                        <div class="card-top">
+                            <div class="card-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
+                            </div>
+                            <span class="status-pill">Hardware &amp; LLM</span>
+                        </div>
+                        <h3>Animació CPU</h3>
+                        <p>Animació demostrativa del funcionament de la CPU &amp; LLM.</p>
+                    </div>
+                    <div class="card-footer">
+                        <span class="card-meta-text">Interactiva</span>
+                        <a href="animacions/CPU/index.html" class="pill-link" target="_blank" rel="noopener">Veure animació &#8599;</a>
+                    </div>
+                </article>
+
+                <article class="showcase-card">
+                    <div>
+                        <div class="card-top">
+                            <div class="card-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"/><path d="M6 10v2a6 6 0 0 0 12 0v-2"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg>
+                            </div>
+                            <span class="status-pill">IA · Transformers</span>
+                        </div>
+                        <h3>Animació Transformers &amp; Tokens</h3>
                         <p>Visualització interactiva de com un LLM trosseja el text en tokens i el processa mitjançant capes d'atenció.</p>
                     </div>
-                    <a href="animacions/ia-transformers/index.html" class="button" target="_blank" rel="noopener">Veure
-                        animació</a>
+                    <div class="card-footer">
+                        <span class="card-meta-text">Interactiva</span>
+                        <a href="animacions/ia-transformers/index.html" class="pill-link" target="_blank" rel="noopener">Veure animació &#8599;</a>
+                    </div>
                 </article>
-                <article class="card">
-                    <div class="card-content">
+
+                <article class="showcase-card">
+                    <div>
+                        <div class="card-top">
+                            <div class="card-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                            </div>
+                            <span class="status-pill">Symfony UX</span>
+                        </div>
                         <h3>Animació Symfony UX-native</h3>
                         <p>Exploració interactiva de com Symfony renderitza interfícies híbrides aprofitant els components natius amb AssetMapper i Turbo.</p>
                     </div>
-                    <a href="animacions/UX-native/index-ux-native.html" class="button" target="_blank" rel="noopener">Veure
-                        animació</a>
+                    <div class="card-footer">
+                        <span class="card-meta-text">Interactiva</span>
+                        <a href="animacions/UX-native/index-ux-native.html" class="pill-link" target="_blank" rel="noopener">Veure animació &#8599;</a>
+                    </div>
                 </article>
             </div>
         </section>
@@ -468,9 +539,9 @@
             const savedTheme = localStorage.getItem('theme');
             const systemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
 
-            let initialTheme = 'light';
+            let initialTheme = 'dark';
             if (savedTheme === 'dark' || savedTheme === 'light') initialTheme = savedTheme;
-            else if (systemPrefersDark) initialTheme = 'dark';
+            else if (window.matchMedia('(prefers-color-scheme: light)').matches) initialTheme = 'light';
 
             htmlElement.setAttribute('data-theme', initialTheme);
             if (initialTheme === 'dark') body.classList.add('dark'); else body.classList.remove('dark');
@@ -533,102 +604,279 @@
             }, 150); // Una mica més ràpid per a una millor UX
         });
 
-        // --- 3. Desplaçament automàtic del timeline ---
+        // --- 3. Desplaçament continu (marquee 60fps) del timeline ---
         document.addEventListener('DOMContentLoaded', function () {
             const timeline = document.querySelector('.timeline');
             if (!timeline) return;
 
-            let autoScrollInterval;
+            const originalItems = Array.from(timeline.children);
+            originalItems.forEach(item => {
+                const milestone = item.dataset.milestone;
+                const inner = item.innerHTML;
+                const slot = milestone ? `<span class="event-milestone">${milestone}</span>` : '';
+                item.innerHTML = `
+                    <div class="event-milestone-slot">${slot}</div>
+                    <div class="event-node" aria-hidden="true"></div>
+                    <div class="event-card">${inner}</div>
+                `;
+            });
 
-            function startAutoScroll() {
-                autoScrollInterval = setInterval(() => {
-                    const firstEvent = timeline.querySelector('.event');
-                    if (!firstEvent) return;
+            originalItems.forEach(item => {
+                const clone = item.cloneNode(true);
+                clone.setAttribute('aria-hidden', 'true');
+                timeline.appendChild(clone);
+            });
 
-                    // La longitud de cada pas (ample de l'element + gap)
-                    const scrollStep = firstEvent.offsetWidth + 16;
+            const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            let isPaused = false;
+            let isDragging = false;
+            let dragStartX = 0;
+            let dragStartScroll = 0;
+            let lastTs = null;
+            let exactScroll = timeline.scrollLeft;
 
-                    // Si arriba al final, tornar a l'inici
-                    if (timeline.scrollLeft + timeline.clientWidth >= timeline.scrollWidth - 1) {
-                        timeline.scrollTo({ left: 0, behavior: 'smooth' });
-                    } else {
-                        timeline.scrollBy({ left: scrollStep, behavior: 'smooth' });
+            function getLoopWidth() {
+                return timeline.scrollWidth / 2;
+            }
+
+            function wrapScroll() {
+                const loopW = getLoopWidth();
+                if (loopW <= 0) return;
+                if (timeline.scrollLeft >= loopW) {
+                    timeline.scrollLeft -= loopW;
+                    exactScroll = timeline.scrollLeft;
+                } else if (timeline.scrollLeft < 0) {
+                    timeline.scrollLeft += loopW;
+                    exactScroll = timeline.scrollLeft;
+                }
+            }
+
+            function tickTimeline(ts) {
+                if (lastTs === null) lastTs = ts;
+                const dt = Math.min(0.05, (ts - lastTs) / 1000);
+                lastTs = ts;
+
+                if (!isPaused && !isDragging && !reducedMotion) {
+                    exactScroll += dt * 38;
+                    const loopW = getLoopWidth();
+                    if (loopW > 0 && exactScroll >= loopW) {
+                        exactScroll -= loopW;
                     }
-                }, 1000);
+                    timeline.scrollLeft = exactScroll;
+                } else {
+                    exactScroll = timeline.scrollLeft;
+                }
+
+                requestAnimationFrame(tickTimeline);
             }
 
-            function stopAutoScroll() {
-                clearInterval(autoScrollInterval);
+            requestAnimationFrame(tickTimeline);
+
+            timeline.addEventListener('mouseenter', () => { isPaused = true; });
+            timeline.addEventListener('mouseleave', () => { isPaused = false; isDragging = false; timeline.classList.remove('is-dragging'); lastTs = null; });
+            timeline.addEventListener('touchstart', () => { isPaused = true; }, { passive: true });
+            timeline.addEventListener('touchend', () => { isPaused = false; lastTs = null; });
+
+            timeline.addEventListener('mousedown', (e) => {
+                isDragging = true;
+                dragStartX = e.pageX - timeline.offsetLeft;
+                dragStartScroll = timeline.scrollLeft;
+                timeline.classList.add('is-dragging');
+            });
+
+            window.addEventListener('mouseup', () => {
+                if (!isDragging) return;
+                isDragging = false;
+                timeline.classList.remove('is-dragging');
+                exactScroll = timeline.scrollLeft;
+            });
+
+            timeline.addEventListener('mousemove', (e) => {
+                if (!isDragging) return;
+                e.preventDefault();
+                const x = e.pageX - timeline.offsetLeft;
+                timeline.scrollLeft = dragStartScroll - (x - dragStartX);
+                wrapScroll();
+                exactScroll = timeline.scrollLeft;
+            });
+
+            const prevBtn = document.getElementById('timelinePrev');
+            const nextBtn = document.getElementById('timelineNext');
+            const stepAmount = 220;
+
+            if (prevBtn) {
+                prevBtn.addEventListener('click', () => {
+                    const loopW = getLoopWidth();
+                    if (timeline.scrollLeft < stepAmount && loopW > 0) {
+                        timeline.scrollLeft += loopW;
+                    }
+                    timeline.scrollBy({ left: -stepAmount, behavior: 'smooth' });
+                });
             }
 
-            startAutoScroll();
-
-            // Pausar amb el ratolí
-            timeline.addEventListener('mouseenter', stopAutoScroll);
-            timeline.addEventListener('mouseleave', startAutoScroll);
-
-            // Pausar a touch (mòbils)
-            timeline.addEventListener('touchstart', stopAutoScroll, { passive: true });
-            timeline.addEventListener('touchend', startAutoScroll);
+            if (nextBtn) {
+                nextBtn.addEventListener('click', () => {
+                    timeline.scrollBy({ left: stepAmount, behavior: 'smooth' });
+                    setTimeout(wrapScroll, 350);
+                });
+            }
         });
 
-        // --- 4. Animació de la Terminal d'Evolució ---
+        // --- 4. Editor Interactiu d'Evolució de Llenguatges ---
         document.addEventListener('DOMContentLoaded', function () {
-            const output = document.getElementById('terminal-output');
-            if (!output) return;
+            const tabsEl = document.getElementById('ideTabs');
+            const codeEl = document.getElementById('ideTypedCode');
+            const gutterEl = document.getElementById('ideGutter');
+            const filenameEl = document.getElementById('ideFilename');
+            const eraEl = document.getElementById('ideEra');
+            const statusLangEl = document.getElementById('ideStatusLang');
+            const playBtn = document.getElementById('idePlayToggle');
+            if (!tabsEl || !codeEl || !gutterEl) return;
 
             const codeSnippets = [
-                { lang: "PASCAL", code: "program HelloWorld;\nbegin\n    writeln('Iniciant la programació estructurada...');\nend." },
-                { lang: "COBOL", code: "IDENTIFICATION DIVISION.\nPROGRAM-ID. HELLO-WORLD.\nPROCEDURE DIVISION.\n    DISPLAY 'Processant dades empresarials'." },
-                { lang: "C", code: "#include <stdio.h>\nint main() {\n    printf(\"Aprenent gestió de memòria i punters\\n\");\n    return 0;\n}" },
-                { lang: "Visual Basic", code: "Private Sub Form_Load()\n    MsgBox \"Creant interfícies d'usuari (GUI) ràpidament\"\nEnd Sub" },
-                { lang: "HTML & CSS", code: "<!DOCTYPE html>\n<html>\n<style> body { background: #000; color: #0f0; } </style>\n<body>\n    <h1>L'inici de la Web</h1>\n</body>\n</html>" },
-                { lang: "JavaScript", code: "document.querySelectorAll('h1').forEach(node => {\n    node.innerText += ' ara és dinàmica!';\n});" },
-                { lang: "PHP", code: "<?php\n// Generant contingut al servidor\necho \"Connectant a la base de dades SQL...\";\n?>" },
-                { lang: "Symfony", code: "<?php\nnamespace App\\Controller;\nuse Symfony\\Bundle\\FrameworkBundle\\Controller\\AbstractController;\n\nclass WebController extends AbstractController {\n    // Arquitectura MVC i Frameworks moderns\n}" },
-                { lang: "Intel·ligència Artificial", code: "> Prompt: Escriu el codi complet del projecte i optimitza'l\n\n[ Agent d'IA: Analitzant el context... ]\nGenerant solucions optimitzades en temps real.\nEl futur de la programació ja és aquí." }
+                { lang: "Pascal", file: "hello_world.pas", era: "1990 · Programació estructurada", code: "program HelloWorld;\nbegin\n    writeln('Iniciant la programació estructurada...');\nend." },
+                { lang: "COBOL", file: "HELLO.cbl", era: "1995 · Sistemes empresarials", code: "IDENTIFICATION DIVISION.\nPROGRAM-ID. HELLO-WORLD.\nPROCEDURE DIVISION.\n    DISPLAY 'Processant dades empresarials'." },
+                { lang: "C", file: "main.c", era: "1997 · Memòria i sistemes", code: "#include <stdio.h>\nint main() {\n    printf(\"Aprenent gestió de memòria i punters\\n\");\n    return 0;\n}" },
+                { lang: "Visual Basic", file: "Form1.vb", era: "1994 · Interfícies gràfiques", code: "Private Sub Form_Load()\n    MsgBox \"Creant interfícies d'usuari (GUI) ràpidament\"\nEnd Sub" },
+                { lang: "HTML & CSS", file: "index.html", era: "2000 · L'inici del Web", code: "<!DOCTYPE html>\n<html>\n<style> body { background: #000; color: #0f0; } </style>\n<body>\n    <h1>L'inici de la Web</h1>\n</body>\n</html>" },
+                { lang: "JavaScript", file: "app.js", era: "2006 · Web dinàmica i DOM", code: "document.querySelectorAll('h1').forEach(node => {\n    node.innerText += ' ara és dinàmica!';\n});" },
+                { lang: "PHP", file: "index.php", era: "2017 · Backend i SQL", code: "<?php\n// Generant contingut al servidor\necho \"Connectant a la base de dades SQL...\";\n?>" },
+                { lang: "Symfony", file: "WebController.php", era: "2025 · Arquitectura MVC", code: "<?php\nnamespace App\\Controller;\nuse Symfony\\Bundle\\FrameworkBundle\\Controller\\AbstractController;\n\nclass WebController extends AbstractController {\n    // Arquitectura MVC i Frameworks moderns\n}" },
+                { lang: "IA & Agents", file: "agent.prompt", era: "2026 · Desenvolupament assistit per IA", code: "> Prompt: Escriu el codi complet del projecte i optimitza'l\n\n[ Agent d'IA: Analitzant el context... ]\nGenerant solucions optimitzades en temps real.\nEl futur de la programació ja és aquí." }
             ];
 
+            function escapeHtml(str) {
+                return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+            }
+
+            function highlightCode(raw) {
+                const tokenRegex = /(\/\/[^\n]*|<!--[\s\S]*?-->|"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|<\/?[a-zA-Z!][a-zA-Z0-9-]*>?|\b(?:program|begin|end|writeln|int|return|Private|Sub|End|document|forEach|namespace|use|class|extends|echo|Prompt)\b|\b\d+\b)/g;
+                let out = '';
+                let lastIndex = 0;
+                let match;
+                while ((match = tokenRegex.exec(raw)) !== null) {
+                    if (match.index > lastIndex) {
+                        out += escapeHtml(raw.slice(lastIndex, match.index));
+                    }
+                    const tok = match[0];
+                    let cls = 'tok-kw';
+                    if (tok.startsWith('//') || tok.startsWith('<!--')) cls = 'tok-com';
+                    else if (tok.startsWith('"') || tok.startsWith("'")) cls = 'tok-str';
+                    else if (tok.startsWith('<')) cls = 'tok-tag';
+                    else if (/^\d+$/.test(tok)) cls = 'tok-num';
+                    out += `<span class="${cls}">${escapeHtml(tok)}</span>`;
+                    lastIndex = tokenRegex.lastIndex;
+                }
+                if (lastIndex < raw.length) {
+                    out += escapeHtml(raw.slice(lastIndex));
+                }
+                return out;
+            }
+
+            const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             let snippetIndex = 0;
             let charIndex = 0;
             let isDeleting = false;
+            let isPaused = reducedMotion;
+            let timerId = null;
+
+            tabsEl.innerHTML = codeSnippets.map((s, idx) =>
+                `<button type="button" class="ide-tab${idx === 0 ? ' active' : ''}" data-idx="${idx}" role="tab" aria-selected="${idx === 0}">${s.lang}</button>`
+            ).join('');
+
+            const tabBtns = Array.from(tabsEl.querySelectorAll('.ide-tab'));
+
+            function updateMeta(snippet) {
+                if (filenameEl) filenameEl.textContent = snippet.file;
+                if (eraEl) eraEl.textContent = snippet.era;
+                if (statusLangEl) statusLangEl.textContent = snippet.lang.toUpperCase();
+                tabBtns.forEach((btn, idx) => {
+                    const active = idx === snippetIndex;
+                    btn.classList.toggle('active', active);
+                    btn.setAttribute('aria-selected', String(active));
+                });
+            }
+
+            function renderCode(text) {
+                codeEl.innerHTML = highlightCode(text);
+                const lineCount = Math.max(1, text.split('\n').length);
+                gutterEl.textContent = Array.from({ length: lineCount }, (_, i) => i + 1).join('\n');
+            }
+
+            function scheduleNext(delay) {
+                clearTimeout(timerId);
+                if (!isPaused) {
+                    timerId = setTimeout(typeWriter, delay);
+                }
+            }
 
             function typeWriter() {
-                const currentSnippet = codeSnippets[snippetIndex];
-                
-                if (charIndex === 0 && !isDeleting) {
-                    output.innerHTML = `<div class="terminal-lang-badge">${currentSnippet.lang}</div><span class="typed-code"></span><span class="cursor">_</span>`;
-                }
-
-                const typedCodeSpan = output.querySelector('.typed-code');
-                const fullText = currentSnippet.code;
+                const snippet = codeSnippets[snippetIndex];
+                const fullText = snippet.code;
 
                 if (!isDeleting) {
-                    typedCodeSpan.textContent = fullText.substring(0, charIndex + 1);
-                    charIndex++;
+                    if (charIndex === 0) updateMeta(snippet);
+                    charIndex = Math.min(fullText.length, charIndex + 1);
+                    renderCode(fullText.slice(0, charIndex));
 
-                    if (charIndex === fullText.length) {
+                    if (charIndex >= fullText.length) {
                         isDeleting = true;
-                        setTimeout(typeWriter, 4000); // Pausa al final per poder llegir
+                        scheduleNext(3600);
                     } else {
-                        setTimeout(typeWriter, 40); // Velocitat d'escriptura
+                        scheduleNext(28);
                     }
                 } else {
-                    typedCodeSpan.textContent = fullText.substring(0, charIndex - 1);
-                    charIndex--;
+                    charIndex = Math.max(0, charIndex - 1);
+                    renderCode(fullText.slice(0, charIndex));
 
                     if (charIndex === 0) {
                         isDeleting = false;
                         snippetIndex = (snippetIndex + 1) % codeSnippets.length;
-                        setTimeout(typeWriter, 500); // Pausa abans del nou snippet
+                        scheduleNext(350);
                     } else {
-                        setTimeout(typeWriter, 15); // Velocitat d'esborrat més ràpida
+                        scheduleNext(10);
                     }
                 }
             }
 
-            // Iniciar amb retard
-            setTimeout(typeWriter, 1000);
+            tabBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    clearTimeout(timerId);
+                    snippetIndex = Number(btn.dataset.idx);
+                    const snippet = codeSnippets[snippetIndex];
+                    updateMeta(snippet);
+                    isDeleting = false;
+                    if (isPaused) {
+                        charIndex = snippet.code.length;
+                        renderCode(snippet.code);
+                    } else {
+                        charIndex = 0;
+                        renderCode('');
+                        scheduleNext(120);
+                    }
+                });
+            });
+
+            if (playBtn) {
+                playBtn.textContent = isPaused ? '▶ Auto' : '⏸ Pausa';
+                playBtn.addEventListener('click', () => {
+                    isPaused = !isPaused;
+                    playBtn.textContent = isPaused ? '▶ Auto' : '⏸ Pausa';
+                    if (isPaused) {
+                        clearTimeout(timerId);
+                    } else {
+                        scheduleNext(200);
+                    }
+                });
+            }
+
+            updateMeta(codeSnippets[0]);
+            if (reducedMotion) {
+                charIndex = codeSnippets[0].code.length;
+                renderCode(codeSnippets[0].code);
+            } else {
+                scheduleNext(600);
+            }
         });
 
         // --- 5. Llibreta Digital Metodològica (Pestanyes) ---
@@ -651,6 +899,343 @@
                     }
                 });
             });
+        });
+
+        // --- 6. Barra de progrés de lectura i Scroll Reveal ---
+        document.addEventListener('DOMContentLoaded', function () {
+            const progressEl = document.getElementById('scrollProgress');
+            if (progressEl) {
+                const updateProgress = () => {
+                    const scrollTop = window.scrollY || document.documentElement.scrollTop;
+                    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                    const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+                    progressEl.style.width = pct.toFixed(1) + '%';
+                };
+                window.addEventListener('scroll', updateProgress, { passive: true });
+                updateProgress();
+            }
+
+            const revealTargets = document.querySelectorAll('main > section:not(#about), .showcase-card, .grid .card');
+            revealTargets.forEach((el, idx) => {
+                el.classList.add('reveal');
+                if (el.matches('.showcase-card, .grid .card')) {
+                    const delay = idx % 3;
+                    if (delay === 1) el.classList.add('delay-1');
+                    if (delay === 2) el.classList.add('delay-2');
+                }
+            });
+
+            if ('IntersectionObserver' in window) {
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add('is-visible');
+                        }
+                    });
+                }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+                revealTargets.forEach(el => observer.observe(el));
+            } else {
+                revealTargets.forEach(el => el.classList.add('is-visible'));
+            }
+        });
+
+        // --- 7. Esfera 3D de Fibonacci (estàtica, sense backend) ---
+        document.addEventListener('DOMContentLoaded', function () {
+            const orbit = document.getElementById('universeOrbit');
+            const universeEl = document.getElementById('ragUniverse');
+            if (!orbit) return;
+
+            const nodes = [
+                { href: '#carrera', label: 'Carrera · 1990–2026', tone: 'accent', svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>' },
+                { href: '#terminal-evolution', label: 'Evolució de Llenguatges', tone: '', svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>' },
+                { href: '#metodologies', label: 'Evolució Metodològica · ABP', tone: 'accent', svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>' },
+                { href: '#tutoria', label: 'Tutoria i FP Dual (DAW)', tone: '', svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>' },
+                { href: '#erasmus', label: 'Internacionalització · Erasmus+', tone: 'accent', svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>' },
+                { href: 'animacions/http-api-jwt/v2/index.html', label: 'Animació · HTTP API & JWT', tone: '', external: true, svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>' },
+                { href: 'animacions/git/v3/index.html', label: 'Animació · Git, GitHub & Docker', tone: 'accent', external: true, svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><line x1="6" y1="9" x2="6" y2="21"/></svg>' },
+                { href: 'animacions/CPU/index.html', label: 'Animació · CPU & LLM', tone: '', external: true, svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>' },
+                { href: 'animacions/ia-transformers/index.html', label: 'Animació · Transformers & Tokens', tone: 'accent', external: true, svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"/><path d="M6 10v2a6 6 0 0 0 12 0v-2"/><line x1="12" y1="18" x2="12" y2="22"/><line x1="8" y1="22" x2="16" y2="22"/></svg>' },
+                { href: 'animacions/UX-native/index-ux-native.html', label: 'Animació · Symfony UX-native', tone: '', external: true, svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>' },
+                { href: 'projectes/InnovaFP.html', label: 'Projecte · InnovaFP', tone: '', external: true, svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg>' },
+                { href: 'https://www.institutmontilivi.cat', label: 'Institut Montilivi · Girona', tone: 'soft', external: true, svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01"/><path d="M9 12v.01"/><path d="M9 15v.01"/><path d="M9 18v.01"/></svg>' },
+                { href: 'https://www.voradata.cat', label: 'VoraData · IA i Codi', tone: 'soft', external: true, svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>' },
+                { href: '#contact', label: 'Contacte · Email', tone: 'soft', svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>' }
+            ];
+
+            const targetCount = 32;
+            const items = [];
+            for (let i = 0; i < targetCount; i++) {
+                const src = nodes[i % nodes.length];
+                items.push({
+                    ...src,
+                    tone: i >= nodes.length ? 'soft' : src.tone,
+                    isPrimary: i < nodes.length
+                });
+            }
+
+            orbit.innerHTML = items.map((item) => {
+                const toneClass = item.tone ? ' ' + item.tone : '';
+                const attrs = item.external ? ' target="_blank" rel="noopener"' : '';
+                return `
+                    <div class="sphere-item${toneClass}">
+                        <a href="${item.href}"${attrs} data-label="${item.label}" aria-label="${item.label}">
+                            ${item.svg}
+                        </a>
+                    </div>
+                `;
+            }).join('');
+
+            const els = Array.from(orbit.querySelectorAll('.sphere-item'));
+            const count = els.length;
+            const goldenAngle = Math.PI * (3 - Math.sqrt(5));
+            const basePoints = els.map((_, i) => {
+                const y = 1 - (i / Math.max(1, count - 1)) * 2;
+                const r = Math.sqrt(Math.max(0, 1 - y * y));
+                const theta = goldenAngle * i;
+                return {
+                    x: Math.cos(theta) * r,
+                    y: y,
+                    z: Math.sin(theta) * r,
+                    isPrimary: items[i].isPrimary
+                };
+            });
+
+            const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            let paused = false;
+            let yaw = 0.4;
+            let pitch = 0.22;
+            let lastTs = null;
+
+            if (universeEl) {
+                universeEl.addEventListener('mouseenter', () => { paused = true; });
+                universeEl.addEventListener('mouseleave', () => { paused = false; lastTs = null; });
+            }
+
+            function renderFrame(dt) {
+                const radius = universeEl
+                    ? Math.min(universeEl.clientWidth, universeEl.clientHeight) * 0.43
+                    : 128;
+
+                if (!paused && dt > 0) {
+                    yaw += dt * 0.28;
+                    pitch = 0.22 + Math.sin(yaw * 0.4) * 0.1;
+                }
+
+                const cosY = Math.cos(yaw);
+                const sinY = Math.sin(yaw);
+                const cosX = Math.cos(pitch);
+                const sinX = Math.sin(pitch);
+
+                for (let i = 0; i < count; i++) {
+                    const p = basePoints[i];
+                    const x1 = p.x * cosY - p.z * sinY;
+                    const z1 = p.z * cosY + p.x * sinY;
+                    const y2 = p.y * cosX - z1 * sinX;
+                    const z2 = z1 * cosX + p.y * sinX;
+
+                    const persp = 2.8 / (2.8 - z2 * 0.65);
+                    const depth = (z2 + 1) / 2;
+                    const scale = (0.56 + depth * 0.62).toFixed(3);
+                    const opacity = p.isPrimary
+                        ? (0.28 + depth * 0.72).toFixed(2)
+                        : (0.14 + depth * 0.46).toFixed(2);
+                    const zIndex = z2 >= 0 ? 6 : 1;
+
+                    const px = (x1 * radius * persp).toFixed(1);
+                    const py = (y2 * radius * persp).toFixed(1);
+
+                    const el = els[i];
+                    el.style.transform = `translate(calc(-50% + ${px}px), calc(-50% + ${py}px)) scale(${scale})`;
+                    el.style.opacity = opacity;
+                    el.style.zIndex = String(zIndex);
+                }
+            }
+
+            function tickSphere(ts) {
+                if (lastTs === null) lastTs = ts;
+                const dt = Math.min(0.05, (ts - lastTs) / 1000);
+                lastTs = ts;
+                renderFrame(dt);
+                requestAnimationFrame(tickSphere);
+            }
+
+            if (reducedMotion) {
+                renderFrame(0);
+            } else {
+                requestAnimationFrame(tickSphere);
+            }
+        });
+
+        // --- 8. Galàxia Planetària a 2 Nivells (Tutoria, FP Dual & Erasmus+) ---
+        document.addEventListener('DOMContentLoaded', function () {
+            const stage = document.getElementById('galaxyStage');
+            const orbitLayer = document.getElementById('galaxyOrbitLayer');
+            const levelBadge = document.getElementById('galaxyLevelBadge');
+            const titleEl = document.getElementById('galaxyTitle');
+            const descEl = document.getElementById('galaxyDesc');
+            const listEl = document.getElementById('galaxyList');
+            const pillsEl = document.getElementById('galaxyPills');
+            if (!stage || !orbitLayer || !titleEl) return;
+
+            const planets = [
+                {
+                    id: 'tutor',
+                    ring: 'inner',
+                    baseAngle: 0,
+                    short: 'Tutoria',
+                    level: 'Nivell 1 · Tutoria & Empresa',
+                    title: 'Tutoria de Grup i Acompanyament',
+                    desc: "Més enllà del codi, hi ha el creixement personal. Formació transversal on el saber ser és tan important com el saber fer: seguiment personal, orientació acadèmica i professional constant.",
+                    bullets: [],
+                    svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>'
+                },
+                {
+                    id: 'fct',
+                    ring: 'inner',
+                    baseAngle: (Math.PI * 2) / 3,
+                    short: 'Pràctiques FCT',
+                    level: 'Nivell 1 · Tutoria & Empresa',
+                    title: 'Evolució de les Pràctiques (FCT)',
+                    desc: "Històricament, l'alumne realitzava un pas pràctic clau al final del cicle: les FCT (Formació en Centres de Treball), on aplicava els coneixements adquirits presencialment a l'aula dins el teixit professional.",
+                    bullets: [],
+                    svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>'
+                },
+                {
+                    id: 'dual',
+                    ring: 'inner',
+                    baseAngle: (Math.PI * 4) / 3,
+                    short: 'FP Dual DAW',
+                    level: 'Nivell 1 · Tutoria & Empresa',
+                    title: "L'Excel·lència de l'FP Dual en DAW",
+                    desc: "Com a tutor de pràctiques a empreses, hem liderat la implantació de l'<strong>FP Dual</strong> al CFGS de Desenvolupament d'Aplicacions Web. Això implica una reorganització formativa profunda per encabir la dinàmica de la pràctica diària en horaris de cicle formatiu.",
+                    bullets: [
+                        "<strong>Doble vincle:</strong> L'alumne fa d'aprenent/treballador a l'empresa IT (Frontend/Backend).",
+                        "<strong>Mentoria real:</strong> Connexió constant per alinear els reptes de la feina amb el currículum del centre.",
+                        "<strong>Reorganització:</strong> Adaptació contínua de materials i hores lectives centrada a necessitats reals del mercat."
+                    ],
+                    svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>'
+                },
+                {
+                    id: 'eu-projects',
+                    ring: 'outer',
+                    baseAngle: Math.PI / 4,
+                    short: 'Projectes UE',
+                    level: 'Nivell 2 · Internacionalització & Erasmus+',
+                    title: 'Projectes Curriculars Europeus',
+                    desc: "Participació activa en projectes col·laboratius transnacionals. Intercanviem metodologies educatives capdavanteres amb instituts i startups tecnològiques de l'àmbit de la UE per apropar-les al nostre cicle.",
+                    bullets: [],
+                    svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>'
+                },
+                {
+                    id: 'erasmus-mob',
+                    ring: 'outer',
+                    baseAngle: Math.PI + Math.PI / 4,
+                    short: 'Erasmus+',
+                    level: 'Nivell 2 · Internacionalització & Erasmus+',
+                    title: 'Mobilitat i FCT Europea',
+                    desc: "Tutorització i seguiment exigent d'alumnes realitzant l'FCT becats per <strong>Erasmus+</strong> a empreses estrangeres. Garantim que visquin una experiència transversal impecable i assoleixin cotes altes d'autonomia professional IT.",
+                    bullets: [],
+                    svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>'
+                }
+            ];
+
+            orbitLayer.innerHTML = planets.map((p, idx) => `
+                <button type="button" class="planet-btn" data-idx="${idx}" data-ring="${p.ring}" data-short="${p.short}" aria-label="${p.title}">
+                    ${p.svg}
+                </button>
+            `).join('');
+
+            if (pillsEl) {
+                pillsEl.innerHTML = planets.map((p, idx) => `
+                    <button type="button" class="galaxy-pill-btn" data-idx="${idx}" role="tab">${p.short}</button>
+                `).join('');
+            }
+
+            const planetBtns = Array.from(orbitLayer.querySelectorAll('.planet-btn'));
+            const pillBtns = pillsEl ? Array.from(pillsEl.querySelectorAll('.galaxy-pill-btn')) : [];
+            let activeIdx = 2; // FP Dual destacat inicialment
+
+            function selectPlanet(idx) {
+                activeIdx = idx;
+                const p = planets[idx];
+                if (!p) return;
+
+                levelBadge.textContent = p.level;
+                levelBadge.classList.toggle('outer', p.ring === 'outer');
+                titleEl.textContent = p.title;
+                descEl.innerHTML = p.desc;
+
+                if (p.bullets && p.bullets.length > 0) {
+                    listEl.innerHTML = p.bullets.map(b => `<li>${b}</li>`).join('');
+                    listEl.style.display = 'grid';
+                } else {
+                    listEl.innerHTML = '';
+                    listEl.style.display = 'none';
+                }
+
+                planetBtns.forEach((btn, i) => btn.classList.toggle('active', i === idx));
+                pillBtns.forEach((btn, i) => {
+                    btn.classList.toggle('active', i === idx);
+                    btn.setAttribute('aria-selected', String(i === idx));
+                });
+            }
+
+            planetBtns.forEach((btn, idx) => {
+                btn.addEventListener('click', () => selectPlanet(idx));
+                btn.addEventListener('mouseenter', () => selectPlanet(idx));
+            });
+
+            pillBtns.forEach((btn, idx) => {
+                btn.addEventListener('click', () => selectPlanet(idx));
+            });
+
+            selectPlanet(activeIdx);
+
+            const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            let paused = false;
+            let innerAngle = 0;
+            let outerAngle = 0;
+            let lastTs = null;
+
+            stage.addEventListener('mouseenter', () => { paused = true; });
+            stage.addEventListener('mouseleave', () => { paused = false; lastTs = null; });
+            stage.addEventListener('focusin', () => { paused = true; });
+            stage.addEventListener('focusout', () => { paused = false; lastTs = null; });
+
+            function positionPlanets(dt) {
+                const size = stage.clientWidth || 360;
+                const innerR = size * 0.26;
+                const outerR = size * 0.44;
+
+                if (!paused && dt > 0) {
+                    innerAngle += dt * 0.22;
+                    outerAngle -= dt * 0.14;
+                }
+
+                planetBtns.forEach((btn, idx) => {
+                    const p = planets[idx];
+                    const r = p.ring === 'inner' ? innerR : outerR;
+                    const angle = p.baseAngle + (p.ring === 'inner' ? innerAngle : outerAngle);
+                    const x = Math.cos(angle) * r;
+                    const y = Math.sin(angle) * r;
+                    btn.style.transform = `translate(calc(-50% + ${x.toFixed(1)}px), calc(-50% + ${y.toFixed(1)}px))`;
+                });
+            }
+
+            function tickGalaxy(ts) {
+                if (lastTs === null) lastTs = ts;
+                const dt = Math.min(0.05, (ts - lastTs) / 1000);
+                lastTs = ts;
+                positionPlanets(dt);
+                requestAnimationFrame(tickGalaxy);
+            }
+
+            if (reducedMotion) {
+                positionPlanets(0);
+            } else {
+                requestAnimationFrame(tickGalaxy);
+            }
         });
     </script>
 </body>
